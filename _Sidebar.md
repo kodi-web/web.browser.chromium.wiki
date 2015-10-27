@@ -1,3 +1,3 @@
 * [General](https://github.com/EsMaSol/mupel/wiki)
 * [Usage](Usage)
-  * [SUID (super user)](Linux-SUID-Sandbox)
+  * [Linux SUID Sandbox (super user)](Linux-SUID-Sandbox)
