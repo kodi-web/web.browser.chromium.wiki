@@ -3,7 +3,7 @@
 
 -------------
 
-Fixed web window GUI control id's:
+### Fixed web window GUI control id's:
 
 * URL string (```id=110```), field to edit load url of ```webaddon``` control.: 
 ```xml
@@ -18,4 +18,13 @@ Fixed web window GUI control id's:
 	<texturenofocus border="20">KeyboardEditArea.png</texturenofocus>
 </control>
 ```
-* --
+
+-------------
+
+### Web window C++ program code guide:
+
+To support GUI info parts (from ```CGUIInfoManager```) must be on related Window/Dialog class (parent is ```CGUIWindow```) the following function be added with return of ```true```:
+```cpp
+virtual bool HasWebControl() const { return true; };
+```
+
