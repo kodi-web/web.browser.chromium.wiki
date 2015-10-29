@@ -101,6 +101,11 @@
         <td>string</td>
         <td>To get a information text (if available) of a focused link on e.g web site</td>
     </tr>
+    <tr>
+        <td>WebControl.StatusMessage</td>
+        <td>string</td>
+        <td>To get focused url link on web site</td>
+    </tr>
 </table>
 
 -------------
