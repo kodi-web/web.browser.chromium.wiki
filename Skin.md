@@ -106,6 +106,53 @@
         <td>string</td>
         <td>To get focused url link on web site</td>
     </tr>
+    <thead>
+        <tr>
+          <th></th>
+        </tr>
+    </thead>
+    <thead>
+        <tr>
+          <th><sub>Values to ask kodi from skin, 'ID' is for the control id which contains web control</sub></th>
+          <th><sub>Type</sub></th>
+          <th><sub>Description:</sub></th>
+        </tr>
+    </thead>
+    <tr>
+        <td>WebControlCmd.Message('ID',Back)</td>
+        <td>command</td>
+        <td>Go to previous opened website back (if available)</td>
+    </tr>
+    <tr>
+        <td>WebControlCmd.Message('ID',Fwd)</td>
+        <td>command</td>
+        <td>Go to previous opened website forward (if available)</td>
+    </tr>
+    <tr>
+        <td>WebControlCmd.Message('ID',Load)</td>
+        <td>command</td>
+        <td>To load under <b>id="110"</b> inserted URL</td>
+    </tr>
+    <tr>
+        <td>WebControlCmd.Message('ID',Reload)</td>
+        <td>command</td>
+        <td>To reload currently active URL</td>
+    </tr>
+    <tr>
+        <td>WebControlCmd.Message('ID',Favorites)</td>
+        <td>command</td>
+        <td>Open dialogue with favourite URL's</td>
+    </tr>
+    <tr>
+        <td>WebControlCmd.Message('ID',Home)</td>
+        <td>command</td>
+        <td>Change url to home website</td>
+    </tr>
+    <tr>
+        <td>WebControlCmd.Message('ID',Settings)</td>
+        <td>command</td>
+        <td>To open settings dialogue of web control (if available)</td>
+    </tr>
 </table>
 
 -------------
