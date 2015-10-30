@@ -4,8 +4,7 @@ We need a SUID helper binary to turn on the sandbox on Linux. This becomes norma
 
 After add-on installation must be one time in Kodi the super user password inserted to allow correct rights of them.
 
-*<p align="center"><img src="help.CAddonGUIDialogProgress.png" width="640" height="480"></p>*
-
+*<p align="center">![Help Image 0](help.CAddonGUIDialogProgress.png)</p>*
 
 ## `SUID` helper executable
 The `SUID` helper binary is called `chrome_sandbox` and must be separately from the main 'web.browser.chromium' add-on.
